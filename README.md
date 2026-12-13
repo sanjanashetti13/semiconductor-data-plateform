@@ -153,9 +153,9 @@ Production host is **Azure App Service** in **Central India**. GitHub Actions bu
 | **URL** | [Live demo](https://semiconductor-ai-sanjana-acexfdc7g7gfayay.centralindia-01.azurewebsites.net/) |
 
 <p align="center">
-  <img src="image.png" alt="Azure App Service deployment environment" width="800" />
+  <img src="docs/screenshots/azure-app-service.png" alt="Azure App Service — semiconductor-ai-sanjana running in Central India" width="800" />
   <br />
-  <em>Azure Portal — App Service deployment environment (Central India)</em>
+  <em>Azure Portal — App Service <code>semiconductor-ai-sanjana</code> (Linux, Python 3.11, Central India, Running)</em>
 </p>
 
 ---
