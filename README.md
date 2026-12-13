@@ -152,9 +152,9 @@ Production host is **Azure App Service** in **Central India**. GitHub Actions bu
 | **CI/CD** | GitHub Actions → OIDC (`AZURE_CLIENT_ID` / `TENANT_ID` / `SUBSCRIPTION_ID`) |
 | **URL** | [Live demo](https://semiconductor-ai-sanjana-acexfdc7g7gfayay.centralindia-01.azurewebsites.net/) |
 
-![Azure App Service deployment environment](docs/screenshots/azure-app-service.png)
-
 <p align="center">
+  <img src="image.png" alt="Azure App Service deployment environment" width="800" />
+  <br />
   <em>Azure Portal — App Service deployment environment (Central India)</em>
 </p>
 
