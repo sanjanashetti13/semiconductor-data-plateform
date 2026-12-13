@@ -140,23 +140,16 @@ Secrets never go in `VITE_*`. See [`.env.example`](.env.example).
 
 ## Deploy
 
-Production host is **Azure App Service** in **Central India**. GitHub Actions builds the React UI and deploys FastAPI with OIDC. The app serves UI + API on one URL (`bash startup.sh`).
-
-| | |
-|---|---|
-| **Service** | Azure App Service (Linux) |
-| **App** | `semiconductor-ai-sanjana` |
-| **Region** | Central India |
-| **Runtime** | Python 3.11 |
-| **Startup** | `bash startup.sh` |
-| **CI/CD** | GitHub Actions → OIDC (`AZURE_CLIENT_ID` / `TENANT_ID` / `SUBSCRIPTION_ID`) |
-| **URL** | [Live demo](https://semiconductor-ai-sanjana-acexfdc7g7gfayay.centralindia-01.azurewebsites.net/) |
+**Azure App Service** (Linux · Python 3.11 · Central India) · `bash startup.sh`  
+CI: GitHub Actions builds React + deploys with OIDC (`AZURE_CLIENT_ID` / `TENANT_ID` / `SUBSCRIPTION_ID`).
 
 <p align="center">
   <img src="docs/screenshots/azure-app-service.png" alt="Azure App Service — semiconductor-ai-sanjana running in Central India" width="800" />
   <br />
   <em>Azure Portal — App Service <code>semiconductor-ai-sanjana</code> (Linux, Python 3.11, Central India, Running)</em>
 </p>
+
+**Demo:** [semiconductor-ai-sanjana-acexfdc7g7gfayay.centralindia-01.azurewebsites.net](https://semiconductor-ai-sanjana-acexfdc7g7gfayay.centralindia-01.azurewebsites.net/)
 
 ---
 
