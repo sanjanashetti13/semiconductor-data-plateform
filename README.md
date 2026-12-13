@@ -3,7 +3,7 @@
 **Azure Data Copilot** — an end-to-end **data engineering + AI** platform for semiconductor manufacturing analytics: lakehouse ETL on Databricks, curated Azure SQL, Power BI, and a multi-agent Copilot over live warehouse data.
 
 <p align="center">
-  <a href="https://semiconductor-ai-sanjana.azurewebsites.net"><strong>Live Demo</strong></a>
+  <a href="https://semiconductor-ai-sanjana-acexfdc7g7gfayay.centralindia-01.azurewebsites.net/"><strong>Live Demo</strong></a>
   ·
   <a href="https://github.com/sanjanashetti13/semiconductor-data-plateform">GitHub</a>
   ·
@@ -140,10 +140,16 @@ Secrets never go in `VITE_*`. See [`.env.example`](.env.example).
 
 ## Deploy
 
-**Azure App Service** (Linux · Python 3.11) · `bash startup.sh`  
+**Azure App Service** (Linux · Python 3.11 · Central India) · startup `bash startup.sh`  
 CI: GitHub Actions builds React + deploys with OIDC (`AZURE_CLIENT_ID` / `TENANT_ID` / `SUBSCRIPTION_ID`).
 
-**Demo:** [semiconductor-ai-sanjana.azurewebsites.net](https://semiconductor-ai-sanjana.azurewebsites.net)
+<p align="center">
+  <img src="docs/screenshots/azure-app-service.png" alt="Azure App Service deployment — semiconductor-ai-sanjana in Central India" width="800" />
+  <br />
+  <em>Azure App Service — production host for FastAPI + React (same-origin <code>/api</code>)</em>
+</p>
+
+**Demo:** [semiconductor-ai-sanjana-acexfdc7g7gfayay.centralindia-01.azurewebsites.net](https://semiconductor-ai-sanjana-acexfdc7g7gfayay.centralindia-01.azurewebsites.net/)
 
 ---
 
